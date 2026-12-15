@@ -6,6 +6,12 @@ A web-based management interface for 5G MiFi devices running on embedded Linux s
 
 > ⭐ **If you find this project useful, please give it a star!** It took a week of hard work to build this backend. Your support means a lot!
 
+> ⚠️ **Repository visibility notice — December 15, 2026**
+>
+> The repository was accidentally changed from public to private and later returned to public. GitHub removed the previous stars and watchers, and detached the public forks from this repository. Changing the visibility back does not automatically restore those relationships. The detached fork copies remain under their owners' accounts. Before the change, this project had approximately 400 stars and more than 100 public forks. If you are still interested in the project, please star it again and create a fresh fork from this original repository.
+>
+> <img src="docs/44.png" alt="GitHub Community response about the visibility change" width="100%" />
+
 ## 📦 Versions
 
 This project provides two versions for different devices:
